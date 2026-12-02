@@ -29,3 +29,9 @@ Voici une vidéo de moi en HVGA (480 × 320), gardez à l'esprit que l'on filmer
 Pour la démo en vol, il faudra attendre que le projet du flight controler (https://github.com/Jamane92/Flight_Controler_STM32F405RGT6) soit terminé. 
 
 Pour voir les performances du montage, voir le folder dedié.
+
+**Pour aller plus loin sur la conception matérielle**, le dossier [PCB](PCB/README.md) détaille :
+- la chaîne d'alimentation (OR'ing USB / contrôleur de vol, LDO 3,3 V, rails 2,8 V et 1,5 V de la caméra) ;
+- l'intégration du module ESP32-C5 et le bus caméra DVP (terminaisons série, translation de niveau de l'horloge) ;
+- le stack-up réel ;
+- une **analyse d'impédance de la paire différentielle USB** : ce que demande la norme, ce qui a réellement été routé, pourquoi ça fonctionne en Full-Speed, et comment je le corrigerais.
